@@ -18,4 +18,4 @@
 
 ---
 
-作者全网统一笔名「沉墨的夜」：[掘金](https://juejin.cn/user/2943845769675065) · [CSDN](https://blog.csdn.net/lonely_baby) · [知乎](https://www.zhihu.com/people/xiao-yu-er-84-55-54) · [博客园](https://www.cnblogs.com/yifanyunchuang) · GitHub（本页）。
+作者全网统一笔名「沉墨的夜」：[掘金](https://juejin.cn/user/2943845769675065) · [CSDN](https://blog.csdn.net/lonely_baby) · [知乎](https://www.zhihu.com/people/xiao-yu-er-84-55-54) · [博客园](https://www.cnblogs.com/yifanyunchuang) · [百家号](https://author.baidu.com/home/1875223633584754) · GitHub（本页）。
